@@ -197,16 +197,11 @@ Logging is configured in `src/main/resources/log4j2.xml` with:
 4. Push to the branch
 5. Create a Pull Request
 
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
 ## 👨‍💻 Author
 
-[Your Name]
-- LinkedIn: [Your LinkedIn]
-- Email: [Your Email]
-- GitHub: [Your GitHub]
+Nishant Bansod
+- LinkedIn: www.linkedin.com/in/nishantbansod
+- Email: njbansod@gmail.com
 
 ---
 
