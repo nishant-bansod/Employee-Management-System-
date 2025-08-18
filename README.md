@@ -201,7 +201,7 @@ Logging is configured in `src/main/resources/log4j2.xml` with:
 
 Nishant Bansod
 - LinkedIn: www.linkedin.com/in/nishantbansod
-- Email: njbansod@gmail.com
+- Email: nishant.bansod.29@gmail.com
 
 ---
 
